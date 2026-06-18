@@ -1,3 +1,5 @@
 git status : minha branch
 principal e o status dos meus
 commits
+a023cfd (HEAD -> master) feat: cria arquivo README inicialEvidência
+git diff: mostra as diferenças do meu ultimo commit para o meu trabalho atual.
