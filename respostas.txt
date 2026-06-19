@@ -3,3 +3,9 @@ principal e o status dos meus
 commits
 a023cfd (HEAD -> master) feat: cria arquivo README inicialEvidência
 git diff: mostra as diferenças do meu ultimo commit para o meu trabalho atual.
+
+Qual a diferença entre os dois comandos?: 
+A principal diferença é na forma de informações "conteúdo". O git log da muita informação bem detalhada. O git --oneline da a informação "conteudo" de forma bem resumida direto ao ponto.
+O que esse comando apresenta?
+O git show apresenta o ultimo commit realizado e detalhes como: o autor; a data e a mensagem descritiva do commit.
+ As linhas exatas que foram adicionadas, removidas ou alteradas em cada arquivo.

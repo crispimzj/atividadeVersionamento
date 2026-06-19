@@ -1,0 +1,6 @@
+Liste pelo menos 5 aprendizados sobre Git obtidos durante a atividade.
+1. Como inicializar um repositório;
+2. Como adicionar arquivos ao Stage;
+3. Aprendi comandos;
+4. Aprendi a criar e acessar à pasta;
+5.A diferença entre git log e git log --oneline.
